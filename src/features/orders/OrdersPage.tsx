@@ -21,7 +21,7 @@ export default function OrdersPage() {
     page,
     limit,
   });
-console.log("DATA:", data);
+
   const itemData = useMemo(() => data, [data]);
 
   if (isError) return <p>Something went wrong</p>;
